@@ -1,0 +1,12 @@
+{
+  "name": "funmwalimu",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^5.9.2",
+    "mongoose": "^8.16.2",
+    "pdf-lib": "^1.17.1"
+  }
+}
